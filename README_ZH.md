@@ -166,4 +166,4 @@ python probes/verify_basis.py results/3_7_published_G.basis
   * V. Borovik, E. Briand, *Degenerating Discriminants*, [arXiv:2607.17966](https://arxiv.org/abs/2607.17966)（例 6.3）。
   * E. Feigin, I. Makhlin, [arXiv:2610.40891](https://arxiv.org/abs/2610.40891)。
 * **AI 辅助研究声明**：联系邮箱：`CAOXIANYUE2020@gmail.com`。本项目是继 [four-electron-ccd-conjectures](https://github.com/CXY-one/four-electron-ccd-conjectures) 之后在代数几何量子化学方向的 AI 辅助定理证明探索。大语言模型参与了证明推导、精确计算脚本编写、Lean 4 形式化与文档整理；本项目尚未经过独立同行评议。
-* **许可证说明**：因 `sources/` 目录保留了 BSS 原文网页快照及作者提供的 Macaulay2 / Jupyter 验证代码且其原始许可条款未明示，本仓库未声明统一开源许可证；第三方源文件保留原版权与署名，详见 [sources/README.md](sources/README.md)。
+* **许可证说明**：本仓库原创证明、Lean 4 代码及 Python/Julia 脚本采用 [MIT License](LICENSE) 开源；`sources/` 目录中保留的 BSS 原文快照及作者 MathRepo 脚本归属原作者并保留原版权与条款，不在 MIT 授权范围内，详见 [NOTICE.md](NOTICE.md) 与 [sources/README.md](sources/README.md)。
