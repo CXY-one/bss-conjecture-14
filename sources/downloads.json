@@ -1,0 +1,32 @@
+[
+  {
+    "name": "bss_v2.html",
+    "url": "https://arxiv.org/html/2310.15474v2",
+    "sha256": "15bb3823aeeacf41fd774428ac010d3062914ba35d07a6339bde0ab9a1991d04",
+    "bytes": 379406
+  },
+  {
+    "name": "mathrepo.html",
+    "url": "https://mathrepo.mis.mpg.de/CCdegreeGrassmannian/",
+    "sha256": "dc00bb61c1e45694cd5200bcd191a151c19941723e3d45a9203fc4718b095bc0",
+    "bytes": 30328
+  },
+  {
+    "name": "Theorem14verifications.ipynb",
+    "url": "https://mathrepo.mis.mpg.de/_downloads/a9bc82a8685720b1c634be2f7dc4e40e/Theorem14verifications.ipynb",
+    "sha256": "d76ba91f3b35c7cfee2e3f06163ec0f0313966d6a2c77c6a4109d50ae0923c0e",
+    "bytes": 10067
+  },
+  {
+    "name": "verifyTheorem14functions.m2",
+    "url": "https://mathrepo.mis.mpg.de/_downloads/b29eb4dce6643d73dcdfebef817e53e6/verifyTheorem14functions.m2",
+    "sha256": "ca849b8e30fefed599678d1d7b2041d38f2bc9ab201ed8892ca696e97caa336f",
+    "bytes": 3074
+  },
+  {
+    "name": "verify39.m2",
+    "url": "https://mathrepo.mis.mpg.de/_downloads/e4eafd5c5f7a31e7740ac41443120bbb/verify39.m2",
+    "sha256": "48bc9b92336c8f17d147b781b85555a527ba4fbed6c65bbc907c61c44637737a",
+    "bytes": 980
+  }
+]

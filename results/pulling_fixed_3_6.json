@@ -1,0 +1,14 @@
+{
+  "d": 3,
+  "n": 6,
+  "point_order": "baseline",
+  "dimension": 10,
+  "vertices": 30,
+  "maximal_nonempty_width_subsets": 10,
+  "facets": 21,
+  "memoized_faces": 136,
+  "memoized_simplex_faces": 45,
+  "maximal_simplices": 250,
+  "normalized_volume": 250,
+  "first_nonunit": null
+}

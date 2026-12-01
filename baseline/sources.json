@@ -1,0 +1,60 @@
+[
+  {
+    "name": "borovik",
+    "url": "https://arxiv.org/pdf/2310.15474v2",
+    "npages": 13,
+    "sha256": "095faac7c39287344bc0f3e49a63f4532a6bde098fd315b10f3f4e4215e4d5f5"
+  },
+  {
+    "name": "feigin",
+    "url": "https://arxiv.org/pdf/2403.10074v1",
+    "npages": 21,
+    "sha256": "6884d745048ae3a68a24ff220301284c1a946954b5ba5f0711b58dc1296015a5"
+  },
+  {
+    "name": "pbw",
+    "url": "https://arxiv.org/pdf/2407.07568v1",
+    "npages": 20,
+    "sha256": "ffc20a67ebea0fd8c48c250b7a797a82cf1e1ac8651a7ef77c8630b23bd72204"
+  },
+  {
+    "name": "secondquant",
+    "url": "https://arxiv.org/pdf/2505.17276",
+    "npages": 25,
+    "sha256": "debe1e66dce9f534457aee12701f460ede0682d9ca6581e799dbaaab7d8b295b"
+  },
+  {
+    "name": "sagbi",
+    "url": "https://arxiv.org/pdf/2506.06264",
+    "npages": 20,
+    "sha256": "6b2f0f8fe76ac9ab67e068099550245ffce690e6bdee8ceb1a7bba00c306d98d"
+  },
+  {
+    "name": "apr_2026",
+    "url": "https://arxiv.org/pdf/2604.00751v2",
+    "npages": 27,
+    "sha256": "4c7fab2ec9ad800b1be4ce4fb3c233799c7469d67956a1e74ea8beea0b946c17"
+  },
+  {
+    "name": "degdisc",
+    "url": "https://arxiv.org/pdf/2607.17966",
+    "npages": 33,
+    "sha256": "d18b967083a12fbebe3b47f8665a1ce6e1e796248bcd0e02c37ac4dba8fa3309"
+  },
+  {
+    "name": "oct_2026",
+    "url": "https://arxiv.org/pdf/2610.40891v1",
+    "npages": 27,
+    "sha256": "262b1805f13ae0c8862fa66172551204642d03c72e98231d39b70f6f1cb6d302"
+  },
+  {
+    "name": "verifyTheorem14functions.m2",
+    "url": "https://mathrepo.mis.mpg.de/_downloads/b29eb4dce6643d73dcdfebef817e53e6/verifyTheorem14functions.m2",
+    "sha256": "ca849b8e30fefed599678d1d7b2041d38f2bc9ab201ed8892ca696e97caa336f"
+  },
+  {
+    "name": "verify39.m2",
+    "url": "https://mathrepo.mis.mpg.de/_downloads/e4eafd5c5f7a31e7740ac41443120bbb/verify39.m2",
+    "sha256": "48bc9b92336c8f17d147b781b85555a527ba4fbed6c65bbc907c61c44637737a"
+  }
+]

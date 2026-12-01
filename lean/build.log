@@ -1,0 +1,40 @@
+ℹ [1430/1525] Replayed BSSLeading
+info: .\.\.\.\BSSLeading.lean:77:0: 'BSS.independent_of_distinct_leads' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\BSSLeading.lean:78:0: 'BSS.card_leads_le_finrank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\BSSLeading.lean:79:0: 'BSS.leading_exponents_eq_of_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1516/1525] Replayed BSSChart
+info: .\.\.\.\BSSChart.lean:100:0: 'BSS.Chart.minor_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\BSSChart.lean:101:0: 'BSS.Chart.entry_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\BSSChart.lean:102:0: 'BSS.Chart.entry_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\BSSChart.lean:103:0: 'BSS.Chart.word_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\BSSChart.lean:104:0: 'BSS.Chart.word_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\BSSChart.lean:105:0: 'BSS.Chart.chart_piece_leads' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1521/1525] Replayed BSSToric
+info: .\.\.\.\BSSToric.lean:136:0: 'BSS.Toric.existsUnique_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\BSSToric.lean:137:0: 'BSS.Toric.param_monomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\BSSToric.lean:138:0: 'BSS.Toric.nonstandard_iff_kernel_lead' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\BSSToric.lean:139:0: 'BSS.Toric.nonstandard_upward' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\BSSToric.lean:140:0: 'BSS.Toric.mem_initial_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\BSSToric.lean:141:0: 'BSS.Toric.monomial_mem_initial_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\BSSToric.lean:142:0: 'BSS.Toric.radical_iff_standard_multiples' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\BSSToric.lean:174:0: 'BSS.Chart.chart_toric_variable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\BSSToric.lean:175:0: 'BSS.Chart.chart_toric_radical_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\BSSToric.lean:207:0: 'BSS.Toric.nonradical_of_fiber_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\BSSToric.lean:208:0: 'BSS.Toric.radical_iff_standard_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1522/1525] Replayed BSSRestriction
+info: .\.\.\.\BSSRestriction.lean:71:0: 'BSS.Restrict.keep_old_lead' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\BSSRestriction.lean:72:0: 'BSS.Restrict.initial_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\BSSRestriction.lean:73:0: 'BSS.Restrict.kernel_initial_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\BSSRestriction.lean:100:0: 'BSS.Restrict.zeroPart_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\BSSRestriction.lean:101:0: 'BSS.Restrict.zeroPart_monomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\BSSRestriction.lean:102:0: 'BSS.Restrict.toric_zeroPart' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1523/1525] Replayed BSSFourColumns
+info: .\.\.\.\BSSFourColumns.lean:29:0: 'BSS.FourColumns.mixed_minor_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\BSSFourColumns.lean:30:0: 'BSS.FourColumns.row_one_assignment' depends on axioms: [propext, Quot.sound]
+ℹ [1524/1525] Built BSSAntichain
+info: .\.\.\.\BSSAntichain.lean:83:0: 'BSS.Chart.diagonalExp_indicator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\BSSAntichain.lean:84:0: 'BSS.Chart.diagonal_is_antichain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\BSSAntichain.lean:85:0: 'BSS.Chart.antichain_is_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\BSSAntichain.lean:86:0: 'BSS.Chart.diagonal_range_eq_antichain_indicators' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\BSSAntichain.lean:111:0: 'BSS.Chart.exponents_eq_mixed_antichain_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully.

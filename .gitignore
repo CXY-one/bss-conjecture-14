@@ -1,0 +1,12 @@
+# Lean build output and local package overrides
+lean/.lake/
+
+# Python bytecode and test caches
+**/__pycache__/
+**/*.py[cod]
+.pytest_cache/
+
+# Editor and operating-system metadata
+.DS_Store
+Thumbs.db
+.vscode/

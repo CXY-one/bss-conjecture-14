@@ -1,0 +1,374 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CC degree of the Grassmannian &mdash; MATHREPO 2026-06-16 documentation</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=e59714d7" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/my-theme.css?v=ef797b10" />
+
+  
+    <link rel="shortcut icon" href="../_static/Mathrepo_Favicon.png"/>
+      <script src="../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../_static/documentation_options.js?v=2183c26e"></script>
+      <script src="../_static/doctools.js?v=9bcbadda"></script>
+      <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script crossorigin="anonymous" integrity="sha256-Ae2Vz/4ePdIu6ZyI/5ZGsYnb+m0JlOmKPjt6XZ9JJkA=" src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
+      <script>window.MathJax = {"tex": {"inlineMath": [["$", "$"], ["\\(", "\\)"]], "processEscapes": true}, "options": {"ignoreHtmlClass": "tex2jax_ignore|mathjax_ignore|document", "processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+      <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+      <script src="../_static/js/custom.js?v=432e9122"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../index.html">
+            
+              <img src="../_static/Mathrepo_long_white1.png" class="logo" alt="Logo"/>
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+<li class="toctree-l1"><a class="reference internal" href="../termsofuse.html">Terms of Use</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../years.html">By Year</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../years.html#id1">2025</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../years.html#id2">2024</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../years.html#id3">2023</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../years.html#id4">2022</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../years.html#id5">2021</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../years.html#id6">2020</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../years.html#id7">2019</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../years.html#id8">2018</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../years.html#id9">2017</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../software.html">By Software</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../software.html#bertini">Bertini</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../software.html#cadical">CaDiCaL</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../software.html#cinet-base">CInet::Base</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../software.html#cinet-manysat">CInet::ManySAT</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../software.html#differentialequations-jl">DifferentialEquations.jl</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../software.html#ganak">GANAK</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../software.html#gap">GAP</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../software.html#homotopycontinuation-jl">HomotopyContinuation.jl</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../software.html#homotpycontinuation-jl">HomotpyContinuation.jl</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../software.html#julia">Julia</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../software.html#macaulay2">Macaulay2</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../software.html#magma">MAGMA</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../software.html#maple">Maple</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../software.html#mathematica">Mathematica</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../software.html#matlab">MATLAB</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../software.html#nbc-minisat-all">nbc_minisat_all</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../software.html#numpy-the-code-was-executed-within-a-jupyter-notebook-environment">NumPy. The code was executed within a Jupyter Notebook environment</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../software.html#oscar">OSCAR</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../software.html#oscar-jl">Oscar.jl</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../software.html#parallel">Parallel</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../software.html#pari-gp">Pari/GP</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../software.html#perl">Perl</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../software.html#polymake">Polymake</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../software.html#python">Python</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../software.html#pytorch">PyTorch</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../software.html#rust">Rust</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../software.html#sagbihomotopy">SagbiHomotopy</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../software.html#sagemath">SageMath</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../software.html#scip">SCIP</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../software.html#sharpsat-td">sharpSAT-TD</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../software.html#singular">Singular</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../software.html#soplex">SoPlex</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../software.html#the-computations-were-performed-using-python">The computations were performed using Python</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../software.html#with-the-libraries-cython">with the libraries Cython</a><ul class="simple">
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../authors.html">By Author</a><ul class="simple">
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../events.html">By Events</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../M2_bootcamp/index.html">Macaulay2 bootcamp</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../M2_bootcamp/exercises.html">Exercises</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../M2_bootcamp/exercises.html#macaulay2-general">Macaulay2 general</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../M2_bootcamp/exercises.html#types-and-packages">Types and packages</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../M2_bootcamp/exercises.html#git-and-github">Git and Github</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../M2_bootcamp/transcripts.html">Code transcripts</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../M2_bootcamp/transcripts.html#session-1">Session 1</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../M2_bootcamp/transcripts.html#session-2">Session 2</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../M2_bootcamp/transcripts.html#bestpackage">BestPackage</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../M2_bootcamp/transcripts.html#session-4">Session 4</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../OSCAR/index.html">Meet and greet with OSCAR</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../OSCAR/OscarGroups.html">Groups in OSCAR</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../OSCAR/OscarGroups.html#Rosa's-group">Rosa’s group</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../OSCAR/OscarGroups.html#(Symmetric-and)-Permutation-groups">(Symmetric and) Permutation groups</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../OSCAR/OscarGroups.html#Types-and-methods">Types and methods</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../OSCAR/OscarNumberTheory.html">Number Theory in OSCAR</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../OSCAR/OscarNumberTheory.html#Creating-number-fields">Creating number fields</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../OSCAR/OscarNumberTheory.html#Invariants-and-elements">Invariants and elements</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../OSCAR/OscarNumberTheory.html#Automorphisms-and-Galois-groups">Automorphisms and Galois groups</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../OSCAR/OscarPolytopes.html">Polytopes in OSCAR</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../OSCAR/OscarPolytopes.html#Documentation">Documentation</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../OSCAR/OscarPolytopes.html#Note">Note</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../OSCAR/OscarPolytopes.html#Visualization-note">Visualization note</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../OSCAR/OscarPolytopes.html#Polytopes-are-the-convex-hull-of-finitely-many-points-(V-representation).-The-minimal-set-of-points-=-%22vertices%22">Polytopes are the convex hull of finitely many points (V-representation). The minimal set of points = “vertices”</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../OSCAR/OscarPolytopes.html#Polytopes-are-also-the-intersection-of-finitely-many-half-spaces-(H-representation).-Minimal-set-of-halfspaces-=-%22facets%22">Polytopes are also the intersection of finitely many half-spaces (H-representation). Minimal set of halfspaces = “facets”</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../OSCAR/OscarPolytopes.html#Note-that-we-have-more-properties-(fieldnames)-on-this-list-than-before.-Let's-check-some-of-them-out!">Note that we have more properties (fieldnames) on this list than before. Let’s check some of them out!</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../OSCAR/OscarRingsIdeals.html">Rings and ideals in OSCAR</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../OSCAR/OscarRingsIdeals.html#First-let's-try-things-like-with-Taylor's-presentation:-working-directly-with-Singular">First let’s try things like with Taylor’s presentation: working directly with Singular</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../OSCAR/OscarRingsIdeals.html#Using-Oscar:-So-how-is-this-implemented-in-Oscar?">Using Oscar: So how is this implemented in Oscar?</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../OSCAR/OscarRingsIdeals.html#Let's-take-one-such-primary-component">Let’s take one such primary component</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../OSCAR/OscarRingsIdeals.html#What-else-has-been-written-for-Oscar-ideals?">What else has been written for Oscar ideals?</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../compday/index.html">Computation Day</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../compday/problem1.html">Problem 1</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../compday/problem1.html#solution">Solution</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../compday/problem2.html">Problem 2</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../compday/problem2.html#solution">Solution</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../compday/problem3.html">Problem 3</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../compday/problem3.html#solution">Solution</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../compday/problem4.html">Problem 4</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../compday/problem4.html#solution">Solution</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../compday/problem5.html">Problem 5</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../compday/problem5.html#solution">Solution</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../compday/problem6.html">Problem 6</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../compday/problem7.html">Problem 7</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../compday/problem7.html#solution">Solution</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../compday/problem8.html">Problem 8</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../compday/problem8.html#solution">Solution</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../compday/problem9.html">Problem 9</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../compday/problem9.html#solution">Solution</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../compday/problem10.html">Problem 10</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../compday/problem11.html">Problem 11</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../compday/problem11.html#solution">Solution</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../compday/problem12.html">Problem 12</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../compday/problem12.html#solution">Solution</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../compday/problem13.html">Problem 13</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../compday/problem13.html#solution">Solution</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../compday/problem14.html">Problem 14</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../compday/problem15.html">Problem 15</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../compday/problem16.html">Problem 16</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../compday/problem16.html#solution">Solution</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../compday/problem17.html">Problem 17</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../compday/problem17.html#solution">Solution</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../compday/problem18.html">Problem 18</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../compday/problem18.html#solution">Solution</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../compday/problem19.html">Problem 19</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../compday/problem19.html#solution">Solution</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../compday/problem20.html">Problem 20</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../compday/problem20.html#solution">Solution</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../compday/open_problems.html">Open Problems</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../compday/open_problems.html#explicitly-stated-open-problems-in-articles-by-bernd-sturmfels">Explicitly Stated Open Problems in Articles by Bernd Sturmfels</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../compday/comments.html">Comments</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../compday/comments.html#comments-by-michael-joswig">Comments by Michael Joswig:</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../AZ.html">A - Z</a><ul class="simple">
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">MATHREPO</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content style-external-links">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">CC degree of the Grassmannian</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="cc-degree-of-the-grassmannian">
+<h1>CC degree of the Grassmannian<a class="headerlink" href="#cc-degree-of-the-grassmannian" title="Link to this heading"></a></h1>
+<div class="line-block">
+<div class="line">This page contains auxiliary files to the paper:</div>
+<div class="line">Viktoriia Borovik, Bernd Sturmfels and Svala Sverrisdóttir: Coupled cluster degree of the Grassmannian</div>
+<div class="line">In: Journal of symbolic computation, 128 (2025), 102396</div>
+<div class="line">DOI: <a class="reference external" href="https://dx.doi.org/10.1016/j.jsc.2024.102396">10.1016/j.jsc.2024.102396</a> ARXIV: <a class="reference external" href="https://arxiv.org/abs/2310.15474">https://arxiv.org/abs/2310.15474</a> CODE: <a class="reference external" href="https://mathrepo.mis.mpg.de/CCdegreeGrassmannian/">https://mathrepo.mis.mpg.de/CCdegreeGrassmannian/</a></div>
+</div>
+<p>ABSTRACT:
+We determine the number of complex solutions to a nonlinear eigenvalue problem on the Grassmannian  in its Plücker embedding.
+This is motivated by quantum chemistry, where it represents the truncation to single electrons in coupled cluster theory.
+We prove the formula for the Grassmannian of lines which was conjectured in earlier work with Fabian Faulstich.
+This rests on the geometry of the graph of a birational parametrization of the Grassmannian.
+We present  a squarefree Gröbner basis for this graph, and we develop connections to toric degenerations from representation theory.</p>
+<ul class="simple">
+<li><p>Macaulay2 source code <a class="reference download internal" download="" href="../_downloads/b29eb4dce6643d73dcdfebef817e53e6/verifyTheorem14functions.m2"><code class="xref download docutils literal notranslate"><span class="pre">verifyTheorem14functions.m2</span></code></a>, <a class="reference download internal" download="" href="../_downloads/e4eafd5c5f7a31e7740ac41443120bbb/verify39.m2"><code class="xref download docutils literal notranslate"><span class="pre">Verify</span> <span class="pre">(3,9)</span></code></a></p></li>
+<li><p>Jupyter Notebook <a class="reference download internal" download="" href="../_downloads/a9bc82a8685720b1c634be2f7dc4e40e/Theorem14verifications.ipynb"><code class="xref download docutils literal notranslate"><span class="pre">Theorem</span> <span class="pre">14</span> <span class="pre">Verifications</span></code></a>, <a class="reference download internal" download="" href="../_downloads/45f74b939c6abf6d0460a9ec58086f0b/CCdegOfGrassmannian.ipynb"><code class="xref download docutils literal notranslate"><span class="pre">CC</span> <span class="pre">degree</span> <span class="pre">of</span> <span class="pre">the</span> <span class="pre">Grassmannian</span></code></a></p></li>
+<li><p>Julia source code <a class="reference download internal" download="" href="../_downloads/d1ebca2a60809441d699098409e2a482/9real_sols.jl"><code class="xref download docutils literal notranslate"><span class="pre">9</span> <span class="pre">real</span> <span class="pre">solutions</span></code></a></p></li>
+</ul>
+<section id="verifications-of-theorem-14">
+<h2>Verifications of Theorem 14<a class="headerlink" href="#verifications-of-theorem-14" title="Link to this heading"></a></h2>
+<p>We used <a class="reference external" href="https://macaulay2.com/">Macaulay2</a> (version 1.22) to verify Theorem 14 in the cases of</p>
+<div class="math notranslate nohighlight">
+\[(d,n) = (3,7), (3,8), (3,9), (4,8).\]</div>
+<p>To verify the first statement of Theorem 14 for a specific case you need the function KhovanskiiCheck from the file <a class="reference download internal" download="" href="../_downloads/b29eb4dce6643d73dcdfebef817e53e6/verifyTheorem14functions.m2"><code class="xref download docutils literal notranslate"><span class="pre">verifyTheorem14functions.m2</span></code></a>. To test a specific case of <span class="math notranslate nohighlight">\({\rm Gr}(d,n)\)</span>, e.g. <span class="math notranslate nohighlight">\({\rm Gr}(d,n) = {\rm Gr}(3,7)\)</span>, run</p>
+<div class="highlight-macaulay2 notranslate"><div class="highlight"><pre><span></span><span class="nf">load</span><span class="w"> </span><span class="s">&quot;verifyTheorem14functions.m2&quot;</span>;
+(d,n)<span class="w"> </span>=<span class="w"> </span>(3,7);
+KhovanskiiCheck(d,n)
+</pre></div>
+</div>
+<p>This function compares the Hilbert series for the graph of the parametrization of <span class="math notranslate nohighlight">\({\rm Gr}(d,n)\)</span> and the graph of the corresponding monomial parametrization. Knowing the PBW poset for the Grassmannian speeds up the computation of the ideal <span class="math notranslate nohighlight">\({\mathcal G}(d,n)\)</span>. The usage is as follows:</p>
+<div class="highlight-macaulay2 notranslate"><div class="highlight"><pre><span></span>KhovanskiiCheckWithPoset(3,7,<span class="w"> </span>poset37)
+</pre></div>
+</div>
+<p>Here, poset37 should be a list of lists of indices ordered consistently to the PBW order.</p>
+<p>To verify the second statement of Theorem 14 you need to use the function SquarefreeCheck from <a class="reference download internal" download="" href="../_downloads/b29eb4dce6643d73dcdfebef817e53e6/verifyTheorem14functions.m2"><code class="xref download docutils literal notranslate"><span class="pre">verifyTheorem14functions.m2</span></code></a>:</p>
+<div class="highlight-macaulay2 notranslate"><div class="highlight"><pre><span></span><span class="nf">load</span><span class="w"> </span><span class="s">&quot;verifyTheorem14functions.m2&quot;</span>;
+(d,n)<span class="w"> </span>=<span class="w"> </span>(3,7);
+SquarefreeCheck(d,n,<span class="w"> </span>poset37)
+</pre></div>
+</div>
+<p>Cases <span class="math notranslate nohighlight">\((3,6)\)</span>, <span class="math notranslate nohighlight">\((3,7)\)</span> and <span class="math notranslate nohighlight">\((4,8)\)</span> are verified in the
+Jupyter Notebook <a class="reference download internal" download="" href="../_downloads/a9bc82a8685720b1c634be2f7dc4e40e/Theorem14verifications.ipynb"><code class="xref download docutils literal notranslate"><span class="pre">Theorem</span> <span class="pre">14</span> <span class="pre">Verifications</span></code></a>.
+The PBW posets for all the 4 cases in Remark 15 can also be found in the notebook.
+The case <span class="math notranslate nohighlight">\((4,9)\)</span> was verified using the code <a class="reference download internal" download="" href="../_downloads/e4eafd5c5f7a31e7740ac41443120bbb/verify39.m2"><code class="xref download docutils literal notranslate"><span class="pre">Verify</span> <span class="pre">(3,9)</span></code></a>.
+There we calculate that the CC degree is 574507, while computing the ideals <span class="math notranslate nohighlight">\(G\)</span> and <span class="math notranslate nohighlight">\(T\)</span> takes 9484 seconds
+and verifying the first and second statement in Theorem 14 takes 68 seconds.</p>
+</section>
+<section id="the-cc-degree-of-the-grassmannian-calculated-numerically">
+<h2>The CC degree of the Grassmannian calculated numerically<a class="headerlink" href="#the-cc-degree-of-the-grassmannian-calculated-numerically" title="Link to this heading"></a></h2>
+<p>The code <a class="reference download internal" download="" href="../_downloads/45f74b939c6abf6d0460a9ec58086f0b/CCdegOfGrassmannian.ipynb"><code class="xref download docutils literal notranslate"><span class="pre">CC</span> <span class="pre">degree</span> <span class="pre">of</span> <span class="pre">the</span> <span class="pre">Grassmannian</span></code></a> uses <a class="reference external" href="https://www.juliahomotopycontinuation.org/">HomotopyContinuation.jl</a> (version 2.9.2)
+to calculate the CC degree of the Grassmannian <span class="math notranslate nohighlight">\(\operatorname{Gr}(d,n)\)</span>. By Theorem 1 we can use this code to find the degree of
+the graph <span class="math notranslate nohighlight">\(\mathcal{G}(d,n)\)</span> and numerically verify Example 4. Also by Theorem 14 we can use this code to calculate the normalized volume of <span class="math notranslate nohighlight">\(\operatorname{CFFLV}(d,n)\)</span>.</p>
+</section>
+<section id="hamiltonians-providing-real-and-non-degenerate-solutions">
+<h2>Hamiltonians providing real and non-degenerate solutions<a class="headerlink" href="#hamiltonians-providing-real-and-non-degenerate-solutions" title="Link to this heading"></a></h2>
+<p>We illustrate Remark 6 by a small example of CC degree for <span class="math notranslate nohighlight">\(\mathrm{Gr}(2,4)\)</span>. We found a symmetric <span class="math notranslate nohighlight">\(6 \times 6\)</span> Hamiltonian for which CC equations have all 9 solutions real and nondegenerate.</p>
+<div class="math notranslate nohighlight">
+\[\begin{split}H = \begin{bmatrix} 33   &amp;  10  &amp;  -89  &amp;  -25  &amp;  -42  &amp;  -68\\ 10  &amp;    7 &amp;    65  &amp;  -96   &amp;   7  &amp;  -60\\ -89  &amp;   65  &amp;   12  &amp;   50  &amp;  -89   &amp;  16\\ -25  &amp;  -96   &amp;  50  &amp;  -60  &amp;  -70   &amp;  52\\ -42  &amp;    7  &amp;  -89  &amp;  -70  &amp;   34  &amp;  -20\\ -68  &amp;  -60  &amp;   16  &amp;   52  &amp;  -20  &amp;   -4 \end{bmatrix}.\end{split}\]</div>
+<p>Solutions can be found with the code <a class="reference download internal" download="" href="../_downloads/d1ebca2a60809441d699098409e2a482/9real_sols.jl"><code class="xref download docutils literal notranslate"><span class="pre">9</span> <span class="pre">real</span> <span class="pre">solutions</span></code></a> using HomotopyContinuation.jl.</p>
+<hr class="docutils" />
+<p>Project page created: 24/10/2023</p>
+<p>Project contributors: Viktoriia Borovik, Bernd Sturmfels and Svala Sverrisdóttir</p>
+<p>Corresponding author of this page: Svala Sverrrisdóttir, <a class="reference external" href="mailto:svala&#37;&#52;&#48;math&#46;berkeley&#46;edu">svala<span>&#64;</span>math<span>&#46;</span>berkeley<span>&#46;</span>edu</a></p>
+<p>Macaulay2 code written by: Viktoriia Borovik</p>
+<p>Julia code written by: Bernd Sturmfels</p>
+<p>Jupyter notebook written by: Svala Sverrisdottir and Viktoriia Borovik</p>
+<p>Software used: Julia (Version 1.9.2), Macaulay2 (Version 1.22)</p>
+<p>System setup used: MacBook Pro with macOS Venture 13.5.1, Processor 2,6 GHz 6-Core Intel Core i7, Memory 16 GB 2400 MHz DDR4.</p>
+<p>License for code of this project page: MIT License (<a class="reference external" href="https://spdx.org/licenses/MIT.html">https://spdx.org/licenses/MIT.html</a>)</p>
+<p>License for all other content of this project page: CC BY 4.0 (<a class="reference external" href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</a>)</p>
+<p>Last updated 20/10/2023.</p>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2026, Max Planck Institute for Mathematics in the Sciences.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+  
+    <hr />
+    <p>
+      <a href="https://www.mis.mpg.de/imprint/index.html">Imprint</a>
+      <span> / </span>
+      <a href="https://www.mis.mpg.de/imprint/privacy-policy.html">Privacy Policy</a>
+    </p>
+     
+
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

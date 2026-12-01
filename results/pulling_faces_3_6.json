@@ -1,0 +1,22 @@
+{
+  "d": 3,
+  "n": 6,
+  "order_family": "PBW down-ideal extensions, q first in each block",
+  "f_vector_proper_nonempty": [
+    30,
+    236,
+    901,
+    2017,
+    2873,
+    2695,
+    1672,
+    670,
+    163,
+    21
+  ],
+  "faces_including_full": 11279,
+  "face_facet_pairs": 69203,
+  "eligible_primitive_height_checks": 17584,
+  "nonunit_count": 0,
+  "first_counterexample": null
+}
